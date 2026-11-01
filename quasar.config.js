@@ -35,10 +35,13 @@ export default (ctx) => {
       vueRouterMode: 'history',
       gzip: true,
 
-      // app-vite 3 no longer defines process.env for client deps (vue-i18n
-      // dev builds reference it), so provide it explicitly
+      // app-vite 3 no longer defines process.env for client deps; vue-i18n
+      // dev builds reference NODE_ENV and quasar's router wrapper reads
+      // VUE_ROUTER_MODE/VUE_ROUTER_BASE, so provide them explicitly
       define: {
         'process.env.NODE_ENV': JSON.stringify(ctx.dev ? 'development' : 'production'),
+        'process.env.VUE_ROUTER_MODE': JSON.stringify(ctx.dev.vueRouterMode || 'history'),
+        'process.env.VUE_ROUTER_BASE': JSON.stringify('/'),
       },
 
       target: {
