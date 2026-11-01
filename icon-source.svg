@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- Handcraft Software app icon: navy tile, amber hex, { H } monogram (paths, no fonts) -->
+  <rect width="512" height="512" rx="96" fill="#0D1526"/>
+
+  <!-- outer hexagon (pointy-top) -->
+  <polygon points="256,86 397.6,171 397.6,341 256,426 114.4,341 114.4,171"
+    fill="none" stroke="#E8A93A" stroke-width="18" stroke-linejoin="round"/>
+
+  <!-- monogram { H } drawn as strokes -->
+  <g fill="none" stroke="#E8A93A" stroke-linecap="round" stroke-linejoin="round">
+    <!-- left brace -->
+    <path d="M 196,166 C 176,166 169,177 169,199 L 169,231 C 169,247 161,254 145,256 C 161,258 169,265 169,281 L 169,313 C 169,335 176,346 196,346" stroke-width="15"/>
+    <!-- right brace -->
+    <path d="M 316,166 C 336,166 343,177 343,199 L 343,231 C 343,247 351,254 367,256 C 351,258 343,265 343,281 L 343,313 C 343,335 336,346 316,346" stroke-width="15"/>
+    <!-- H -->
+    <path d="M 212,180 L 212,332 M 300,180 L 300,332 M 212,256 L 300,256" stroke-width="20"/>
+  </g>
+</svg>
