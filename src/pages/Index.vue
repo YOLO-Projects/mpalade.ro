@@ -53,7 +53,7 @@ const year = computed(() => new Date().getFullYear());
       <div class="col column items-center justify-center">
         <div class="mp-hero__portrait">
           <BrandLogo class="mp-hero__emblem" :size="360" />
-          <img class="mp-hero__photo" src="marius_palade.jpg" :alt="$t('about.name')" />
+          <img class="mp-hero__photo" src="marius-avatar.jpg" :alt="$t('about.name')" />
         </div>
       </div>
     </section>
