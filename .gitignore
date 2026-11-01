@@ -1,7 +1,6 @@
 .DS_Store
 .thumbs.db
 node_modules
-.eslintcache
 
 # Quasar core related directories
 .quasar
@@ -35,3 +34,4 @@ yarn-error.log*
 
 # AI related
 .omc
+.playwright-mcp
