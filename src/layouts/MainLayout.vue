@@ -1,79 +1,93 @@
 <script setup>
-import MenuButtons from 'components/MenuButtons.vue';
-import { useQuasar } from 'quasar';
-
-const $q = useQuasar();
+import BrandLogo from 'components/BrandLogo.vue';
+import LanguageSwitch from 'components/LanguageSwitch.vue';
+import ThemeToggle from 'components/ThemeToggle.vue';
 </script>
 
-<template><q-layout view="lHh Lpr lFf">
-  <q-header elevated :class="$q.screen.gt.sm ? 'q-pa-sm' : 'q-pa-xs'">
-    <q-toolbar class="row items-center justify-around">
-      <router-link to="/" class="text-white row items-center">
-        <q-toolbar-title :style="$q.screen.gt.sm ? 'font-size: 2em' : 'font-size: 1.4em'">
-          <q-icon class="q-mb-xs" name="home" />
-        </q-toolbar-title>
-      </router-link>
+<template>
+  <q-layout view="lHh Lpr lFf">
+    <q-header class="mp-header">
+      <q-toolbar class="mp-container row items-center justify-between q-py-sm">
+        <router-link to="/" class="mp-brand row items-center no-wrap" :aria-label="$t('aria.home')">
+          <BrandLogo :size="30" />
+          <span v-if="!$q.screen.xs" class="mp-brand-name text-weight-bold">Marius Palade</span>
+        </router-link>
 
-      <q-space />
-
-      <div class="q-mt-sm" v-if="$q.screen.gt.sm">
-        <MenuButtons class="row justify-around" />
-      </div>
-
-      <q-btn color="primary" icon="fas fa-bars" v-else :class="$q.screen.gt.sm ? '' : 'q-mr-sm'">
-        <q-menu>
-          <div class="column bg-primary">
-            <MenuButtons class="column justify-center items-center" />
+        <div class="mp-controls row items-center">
+          <div class="row items-center">
+            <ThemeToggle />
+            <LanguageSwitch />
           </div>
-        </q-menu>
-      </q-btn>
 
-      <q-btn v-if="$q.screen.gt.sm" class="absolute-top-right q-px-lg q-py-none" unelevated color="red" label="Fork me"
-        style="transform: rotate(45deg); top: -3px; right: -34px" no-caps align="center" type="a"
-        href="https://github.com/YOLO-Projects/mpalade.ro" target="_blank" />
+          <div class="mp-seg mp-socials row items-center" style="padding: 4px 6px">
+            <a class="mp-icon-btn" href="https://www.linkedin.com/in/marius-palade/" target="_blank"
+              rel="noopener noreferrer" :aria-label="$t('tooltip.linkedin')" :title="$t('tooltip.linkedin')">
+              <q-icon name="fab fa-linkedin-in" size="15px" />
+            </a>
+            <a class="mp-icon-btn" href="https://github.com/yoyosan" target="_blank" rel="noopener noreferrer"
+              :aria-label="$t('tooltip.github')" :title="$t('tooltip.github')">
+              <q-icon name="fab fa-github" size="15px" />
+            </a>
+            <a class="mp-icon-btn" href="/cv/cv2026.pdf" target="_blank" rel="noopener noreferrer"
+              :aria-label="$t('tooltip.cv')" :title="$t('tooltip.cv')">
+              <q-icon name="fas fa-file-pdf" size="14px" />
+            </a>
+          </div>
+        </div>
+      </q-toolbar>
+    </q-header>
 
-      <q-btn v-else class="absolute-top-right q-px-lg q-py-none" unelevated color="red" icon="fas fa-code-branch"
-        style="transform: rotate(45deg); top: -8px; right: -26px" align="center" type="a"
-        href="https://github.com/YOLO-Projects/mpalade.ro" target="_blank" />
-
-    </q-toolbar>
-  </q-header>
-
-  <q-footer reveal elevated class="orientation-portrait">
-    <q-toolbar class="row self-center text-center q-pa-md">
-      <q-toolbar-title class="text-subtitle2">
-        Made with <a href="https://quasar.dev" target="_blank" class="text-amber">Quasar</a>
-      </q-toolbar-title>
-    </q-toolbar>
-  </q-footer>
-
-  <q-page-container>
-    <router-view />
-  </q-page-container>
-</q-layout>
+    <q-page-container>
+      <router-view />
+    </q-page-container>
+  </q-layout>
 </template>
 
-<style lang="sass">
-.home-link
-  color: white
+<style lang="sass" scoped>
+.mp-brand
+  gap: 10px
 
-.q-toolbar
-  flex-direction: row
+.mp-brand-name
+  color: var(--heading)
+  font-size: 1.05rem
+  letter-spacing: -0.01em
 
-body.screen--sm, body.screen--xs
-  .q-toolbar
-    flex-direction: row
-    align-items: center
-    justify-content: space-around
+.mp-controls
+  gap: 14px
 
-.q-header
-  .q-toolbar__title
-    font-family: Hepta Slab, serif
-    font-weight: 700
-    flex: none
+.mp-controls > div:first-child
+  gap: 8px
 
-a
-  text-decoration: none
-  border: none
-  outline: none
+.mp-socials
+  gap: 8px
+
+:deep(.q-toolbar)
+  padding-left: 0 !important
+  padding-right: 0 !important
+  flex-wrap: wrap
+  row-gap: 10px
+
+@media (max-width: 419px)
+  :deep(.q-toolbar)
+    padding-top: 8px
+    padding-bottom: 8px
+
+  .mp-controls
+    width: 100%
+    justify-content: space-between
+    gap: 8px
+
+  .mp-icon-btn
+    width: 30px
+    height: 30px
+
+  :deep(.mp-seg .q-btn)
+    min-height: 30px !important
+    padding: 2px 6px
+
+  :deep(.mp-seg .q-icon)
+    font-size: 18px
+
+  :deep(.mp-seg--lang .q-btn)
+    font-size: 10px
 </style>

@@ -2,44 +2,30 @@
 import { computed } from 'vue';
 import { useI18n } from 'vue-i18n';
 
-const { locale, t } = useI18n();
-
-const langOptions = computed(() => [
-  { value: 'ro-ro', label: t('language.ro') },
-  { value: 'en-us', label: t('language.en') },
-]);
+const { locale } = useI18n();
 
 const lang = computed({
   get: () => locale.value,
-  set: (v) => {
-    locale.value = v;
+  set: (value) => {
+    locale.value = value;
   },
 });
 </script>
 
-<template><q-select label-color="white" v-model="lang" :options="langOptions" :label="$t('language.label')" borderless emit-value
-  map-options rounded style="min-width: 126px" standout>
-  <template v-slot:prepend>
-    <q-icon color="white" name="language" />
-  </template>
-</q-select>
+<template>
+  <q-btn-toggle v-model="lang" class="mp-seg mp-seg--lang" dense unelevated :ripple="false" :options="[
+    { value: 'en-us', label: 'EN' },
+    { value: 'ro-ro', label: 'RO' },
+  ]">
+    <q-tooltip>{{ $t('language.label') }}</q-tooltip>
+  </q-btn-toggle>
 </template>
 
-<style lang="sass">
-div.q-dialog.fullscreen
-  div.q-dialog__inner
-    div.q-field__prepend.q-field__marginal i
-      color: $primary !important
-
-      div.q-field__label
-        color: $primary !important
-
-      div.q-field__native.row.items-center > span
-        color: $dark !important
-
-div.q-field__control-container > div.q-field__native.row.items-center > span
-  color: white
-
-div.q-field__append.q-field__marginal.row.no-wrap.items-center.q-anchor--skip > i
-  color: white
+<style lang="sass" scoped>
+.mp-seg--lang
+  :deep(.q-btn)
+    font-family: 'JetBrains Mono', 'Courier New', monospace
+    font-size: 11px
+    font-weight: 600
+    min-height: 34px
 </style>

@@ -1,8 +1,8 @@
 {
   "name": "mpalade.ro",
-  "version": "1.0.0",
-  "description": "Marius Palade's official website - Fullstack developer - Laravel, Quasar Framework, Vue.js & many more",
-  "productName": "Marius Palade's official website - Fullstack developer - Laravel, Quasar Framework, Vue.js & many more",
+  "version": "2.0.0",
+  "description": "Marius Palade — Senior Full-Stack & AI Engineer",
+  "productName": "Marius Palade — Senior Full-Stack & AI Engineer",
   "author": "Marius Palade",
   "private": true,
   "scripts": {

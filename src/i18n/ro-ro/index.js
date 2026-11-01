@@ -1,70 +1,97 @@
 export default {
   about: {
-    whoami: 'Cine sunt?',
+    eyebrow: 'Handcraft Software',
+    name: 'Marius Palade',
+    title: 'Inginer Full-Stack & {0}',
+    techline: 'TypeScript · AI/RAG · Node.js · Vue.js · React Native · Laravel',
+    pill: '#OpenToWork · Remote · Worldwide',
     greet: 'Salut! Numele meu este Marius Palade.',
     speciality:
-      'Sunt contractor full-stack senior cu 17+ ani experiență, lucrând în principal cu TypeScript, Vue.js, React, React Native, Laravel și Node.js.',
-    'contact-email': 'Contactează-mă la',
-    availability: 'Disponibil pentru contracte remote EU/UK/US.',
+      'Sunt contractor full-stack senior cu 17+ ani experiență, lucrând în principal cu TypeScript, Vue.js, React, React Native, Laravel și Node.js — în ultima vreme și pe componente AI/RAG.',
+    'contact-cta': 'Contactează-mă',
     projects: 'Mai jos găsești o scurtă prezentare a proiectelor la care am lucrat și lucrez acum.',
   },
+  projects: {
+    title: 'Proiecte',
+  },
+  project: {
+    live: 'Demo',
+    source: 'Cod sursă',
+    'no-source': 'Cod privat',
+    releases: 'Descărcări',
+  },
+  'rag-mdn': {
+    title: 'MDN Developer Chat',
+    status: 'Live',
+    intro:
+      'Răspunsuri AI peste ghidul JavaScript de pe MDN, cu surse citate. Un pipeline RAG hibrid în 3 etape — căutare vectorială + BM25, fuziune de clasamente și reranking neuronal — arătând de ce căutarea vectorială simplă nu este suficientă. Demo-ul live funcționează cu cheile tale API.',
+  },
+  electro: {
+    title: 'Monitor proces de galvanizare',
+    status: 'Live',
+    intro:
+      'Dashboard industrial în timp real pentru monitorizarea băilor de galvanizare: grafice și indicatoare D3.js, o baie 3D interactivă cu Three.js, recomandări generate prin AI și un modul de mentenanță pe un API serverless cu Drizzle + Postgres.',
+  },
   'vue3-forum': {
-    intro: 'Un exemplu de forum, făcut folosind doar tehnologii de front-end.',
-    line1: 'Făcut pentru a-mi îmbunătăți skill-urile de Vue 3 și Firebase.',
-    line2: 'Am urmat acest <a href="https://vueschool.io/courses/the-vuejs-3-master-class" target="_blank">curs</a>.',
-    line3: '',
+    title: 'Forum Vue 3',
     status: 'Gata',
+    intro:
+      'Un exemplu de forum, făcut folosind doar tehnologii de front-end — construit pentru a-mi îmbunătăți skill-urile de Vue 3 și Firebase, urmând cursul Vue School Vue 3 Master Class.',
   },
   lifebuff: {
-    intro: 'O platformă atotcuprinzătoare pentru:',
-    line1: 'A mânca și găti sănătos.',
-    line2: 'A face mișcare suficientă pentru a te menține sănătos.',
-    line3: 'Disponibilă pentru următoarele platforme: browser, aplicație desktop, Android, IOS.',
+    title: 'Lifebuff',
     status: 'Gata',
+    intro:
+      'O platformă atotcuprinzătoare pentru mâncat și gătit sănătos și mișcare suficientă pentru a te menține sănătos — disponibilă pe browser, desktop, iOS și Android.',
+  },
+  replic: {
+    title: 're: plic',
+    status: 'Gata',
+    intro:
+      'Comunicare poștală cu un click — trimite documentele tale către baza ta de clienți, prin poștă sau email, de acasă și de pe orice device.',
+  },
+  todo: {
+    title: 'Awesome TODO',
+    status: 'Gata',
+    intro:
+      'O aplicație simplă pentru lucruri „De făcut", ce folosește Quasar + Vue.js și Firebase — disponibilă pe browser, desktop și Android.',
+  },
+  thepit: {
+    title: 'The PIT',
+    status: 'Gata',
+    intro:
+      'The PIT este locul în care cea mai bună echipă sunt „băieții" — locul în care retrăiești bucuria și inocența copilăriei, la standardele adultului de astăzi.',
   },
   'ql-example': {
     title: 'Exemplu Quasar + Laravel',
-    intro: 'Aplicații șablon care combină super-puterile Laravel 8 și Quasar :)',
-    line1: 'Sunt două proiecte, câte unul pentru fiecare tehnologie. Vezi demo și codul sursă pentru a afla mai multe.',
-    line2: '',
     status: 'Gata',
-  },
-  todo: {
-    intro: 'O aplicație simplă pentru lucruri "De făcut", ce folosește Quasar + Vue.js și Firebase.',
-    line1: 'Disponibilă pentru următoarele platforme: browser, aplicație desktop, Android.',
-    status: 'Gata',
-  },
-  replic: {
-    intro: 'Comunicare poștală cu un click.',
-    line1:
-      'Trimite documentele tale către baza ta de clienți, prin poștă sau email, de la distanță și de pe orice device.',
-    status: 'Gata',
-  },
-  contestatie: {
-    title: 'Contestație amendă',
-    intro: 'Contestă amenda neconstituțională din timpul carantinei.',
-    line1: 'Completează-ți datele personale, plătește(SMS sau card) și apoi urmează pașii din PDF-ul primit.',
-    status: 'Gata',
-  },
-  thepit: {
-    intro: 'The PIT este locul în care cea mai bună echipă sunt "băieții".',
-    line1: 'Locul în care retrăiești bucuria și inocența copilăriei, la standardele adultului de astăzi.',
-    status: 'Gata',
+    intro:
+      'Aplicații șablon care combină super-puterile Laravel 8 și Quasar — două proiecte, câte unul pentru fiecare tehnologie. Vezi demo-ul și codul sursă pentru a afla mai multe.',
   },
   tooltip: {
-    'button-demo': 'Vezi demo',
-    'button-source': 'Vezi codul sursă',
-    'button-no-source': 'Codul sursă nu este disponibil',
-    'button-download': 'Descarcă aplicația',
-    'button-live': 'Vezi live',
     cv: 'CV-ul meu',
     linkedin: 'Profil LinkedIn',
     github: 'Profil GitHub',
   },
   language: {
     label: 'Limba',
-    ro: 'Română',
-    en: 'Engleză',
-    tech: 'Tehnologii folosite',
+  },
+  theme: {
+    auto: 'Sistem',
+    light: 'Luminos',
+    dark: 'Întunecat',
+  },
+  aria: {
+    home: 'Acasă',
+  },
+  meta: {
+    title: 'Marius Palade — Inginer Full-Stack & AI',
+    description:
+      'Contractor full-stack senior cu 17+ ani experiență — TypeScript, AI/RAG, Node.js, Vue.js, React Native și Laravel. Disponibil pentru contracte remote.',
+    noscript: 'Marius Palade — Inginer Full-Stack & AI. Acest site are nevoie de JavaScript.',
+  },
+  footer: {
+    made: 'Făcut cu Quasar',
+    fork: 'Fork acest site',
   },
 };
